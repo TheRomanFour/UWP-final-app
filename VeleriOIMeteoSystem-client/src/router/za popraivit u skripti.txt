@@ -1,0 +1,20 @@
+o je jasan problem — app iz veleriOIMeteoSystemSetup.js ne eksportira Vue aplikaciju kako se očekuje, nego vjerojatno Firebase instancu.
+Možeš mi pokazati sadržaj datoteke veleriOIMeteoSystemSetup.js? Tako ću vidjeti što točno eksportira i kako ispravno dohvatiti $db.
+Ili, ako znaš kako je Firebase inicijaliziran u toj datoteci, najvjerojatnije rješenje je da direktno importaš db umjesto da ga dohvaćaš kroz app.config.globalProperties:
+
+
+veleriOIMeteoSystemSetup.js:
+jsimport { createApp } from 'vue'
+import { initializeApp } from 'firebase/app'
+import { getAuth } from 'firebase/auth'
+
+
+Onda u komponentama možeš koristiti kako god trebaš:
+js// Samo db:
+import { db } from '../../boot/veleriOIMeteoSystemSetup.js'
+
+// Samo app:
+import app from '../../boot/veleriOIMeteoSystemSetup.js'
+
+// Oboje:
+import app, { db } from '../../boot/veleriOIMeteoSystemSetup.js'

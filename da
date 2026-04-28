@@ -1,0 +1,8 @@
+[33m228b082[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m HEAD@{0}: reset: moving to 228b082
+[33m35d8b21[m HEAD@{1}: reset: moving to 35d8b21
+[33m1d51e9c[m HEAD@{2}: commit: remove exposed credentials
+[33m52263bf[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{3}: reset: moving to HEAD~1
+[33mebfefde[m HEAD@{4}: commit: upload to github
+[33m52263bf[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{5}: pull origin main --allow-unrelated-histories: Merge made by the 'ort' strategy.
+[33m35d8b21[m HEAD@{6}: Branch: renamed refs/heads/master to refs/heads/main
+[33m35d8b21[m HEAD@{8}: commit (initial): Initial clean commit
