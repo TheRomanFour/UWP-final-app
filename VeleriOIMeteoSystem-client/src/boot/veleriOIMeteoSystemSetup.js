@@ -8,7 +8,7 @@ const app = createApp({})
 
 const firebaseConfig = {
 
-  apiKey: "AIzaSyBl5vXNP3xSN5nUQmG1yK4sV13mQy-wtOs",
+  apiKey: "myAPIkey",
 
   authDomain: "velerioimeteosystem-e0ab5.firebaseapp.com",
 
